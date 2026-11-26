@@ -1,5 +1,14 @@
 {
-  "scripts": {
-    "postLoad": [ "/pat/roteverything/postload.lua" ]
-  }
+  "author" : "patman",
+  "description" : "makes every item rot\n\nrequires openstarbound\n\nmario why do you decompose me",
+  "friendlyName" : "moldy starbound",
+  "link" : "https://steamcommunity.com/sharedfiles/filedetails/?id=3846376213",
+  "name" : "pat_roteverything",
+  "scripts" : {
+    "postLoad" : ["/pat/roteverything/postload.lua"]
+  },
+  "steamContentId" : "3846376213",
+  "steamDescription" : "makes every item rot\nexcept codexes because starbound doesnt let those rot\n\nrequires [url=https://github.com/OpenStarbound/OpenStarbound]OpenStarbound[img]https://i.imgur.com/GlY6bda.png[/img][/url]\n\n\njoin moldy brongus: https://discord.gg/GdsQSgV\n\ngive me money https://www.patreon.com/pathiccstar - https://ko-fi.com/patmanf\n\nmoldcode: https://github.com/bongus-jive/moldy-starbound\n\n\nmario why do you decompose me\n",
+  "steamTitle" : "moldy starbound [OpenSB]",
+  "version" : "1.0"
 }
